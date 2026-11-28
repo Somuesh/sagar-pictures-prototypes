@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chi Sagar Pictures — The Sealed Invitation (concept presentation)</title>
+<title>Sagar Pictures — The Sealed Invitation (concept presentation)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,400;0,600;0,800;1,400&family=Pinyon+Script&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
@@ -202,7 +202,7 @@ body.single .sheet{grid-template-columns:repeat(2,1fr)}
 </head>
 <body class="single-off">
 <div id="desk"></div>
-<header id="top"><div class="brand"><b>Chi Sagar Pictures</b><span>Sagar Legacy · 1950 — 2026</span></div><div class="tb"><button class="tbtn" id="bReplay">Replay invitation</button><button class="tbtn" id="bSnd" aria-pressed="true">Sound on</button></div></header>
+<header id="top"><div class="brand"><b>Sagar Pictures</b><span>Sagar Legacy · 1950 — 2026</span></div><div class="tb"><button class="tbtn" id="bReplay">Replay invitation</button><button class="tbtn" id="bSnd" aria-pressed="true">Sound on</button></div></header>
 
 <main id="stageB">
   <div id="bookwrap">
@@ -223,9 +223,9 @@ body.single .sheet{grid-template-columns:repeat(2,1fr)}
   <div id="blot"></div>
   <div id="envw"><div id="env">
     <div class="eback"></div>
-    <div class="letter" id="letter"><div class="lf"><div class="lk">You are cordially invited</div><div class="lt">Chi Sagar Pictures</div><div class="lr"></div><div class="ls">A private retrospective · 1950 — 2026</div></div></div>
+    <div class="letter" id="letter"><div class="lf"><div class="lk">You are cordially invited</div><div class="lt">Sagar Pictures</div><div class="lr"></div><div class="ls">A private retrospective · 1950 — 2026</div></div></div>
     <div class="efront"><svg viewBox="0 0 100 66" preserveAspectRatio="none"><path d="M0 0 L50 34.3 L100 0 M0 66 L50 34.3 L100 66" fill="none" stroke="rgba(90,60,30,.35)" stroke-width=".3" vector-effect="non-scaling-stroke"/></svg></div>
-    <div class="addr"><div class="a1">To the guest of honour</div><div class="a2">Chi Sagar Pictures</div><div class="a3">1950 — 2026</div></div>
+    <div class="addr"><div class="a1">To the guest of honour</div><div class="a2">Sagar Pictures</div><div class="a3">1950 — 2026</div></div>
     <div class="post">SAGAR<br>MUMBAI<br>1950</div>
     <div class="flap" id="flap"><div class="ff"></div><div class="fb"></div></div>
     <button id="seal" aria-label="Press and hold to break the wax seal"></button>
@@ -296,11 +296,11 @@ const FIRST={
 };
 
 const UP=[
- {id:'s1',date:'2027-03-15T00:00:00+05:30',lab:'SPRING 2027',title:'Sagar Chronicle',meta:'Epic drama · studio slate showcase',dir:'Amrit Sagar',cast:'Sagar Ensemble',prod:'Chi Sagar Pictures',
-  about:'A flagship narrative showcase celebrating the storytelling craft and multi-generational spirit of Chi Sagar Pictures.',status:'In development · slate showcase'},
- {id:'s2',date:'2027-07-20T00:00:00+05:30',lab:'MID 2027',title:'Legends of the Realm',meta:'Mythology & adventure · series event',dir:'Sagar Creative Team',cast:'Ensemble Cast',prod:'Chi Sagar Pictures',
+ {id:'s1',date:'2027-03-15T00:00:00+05:30',lab:'SPRING 2027',title:'Sagar Chronicle',meta:'Epic drama · studio slate showcase',dir:'Amrit Sagar',cast:'Sagar Ensemble',prod:'Sagar Pictures',
+  about:'A flagship narrative showcase celebrating the storytelling craft and multi-generational spirit of Sagar Pictures.',status:'In development · slate showcase'},
+ {id:'s2',date:'2027-07-20T00:00:00+05:30',lab:'MID 2027',title:'Legends of the Realm',meta:'Mythology & adventure · series event',dir:'Sagar Creative Team',cast:'Ensemble Cast',prod:'Sagar Pictures',
   about:'High-concept mythological and folklore storytelling crafted for contemporary audiences across screens.',status:'Production slate preview'},
- {id:'s3',date:'2027-11-10T00:00:00+05:30',lab:'LATE 2027',title:'Borderline 71',meta:'Historical thriller · archival tribute',dir:'Sagar Pictures Unit',cast:'Ensemble Cast',prod:'Chi Sagar Pictures',
+ {id:'s3',date:'2027-11-10T00:00:00+05:30',lab:'LATE 2027',title:'Borderline 71',meta:'Historical thriller · archival tribute',dir:'Sagar Pictures Unit',cast:'Ensemble Cast',prod:'Sagar Pictures',
   about:'A tense, grounded historical drama continuing the studio’s tradition of gripping real-world inspired narratives.',status:'Planned slate release'}
 ];
 const HORIZON=[
@@ -362,9 +362,9 @@ function buildPages(){
   const P=[],ch=[];const add=(o)=>{if(o.ch>=0&&ch[o.ch]===undefined)ch[o.ch]=P.length;P.push(o);return P.length-1};
   list=filtered();
   add({ch:-1,foot:null,skipSingle:true,html:()=>`<div class="tp"><div class="orn">✦ ✦ ✦</div><p class="lead" style="text-align:center;max-width:15em">Decades of cinema &amp; television, bound for one evening.</p><div class="orn">✦</div><p class="kick" style="text-align:center">Prepared as a design proposal</p></div>`});
-  add({ch:-1,foot:null,html:()=>`<div class="tp"><p class="kick">A private retrospective</p><h1>Chi Sagar<em>Pictures</em></h1><div class="seal-s">S</div><p class="lead" style="text-align:center;margin:0">1950 — 2026</p><div class="rule" style="width:40%"></div><p class="kick sm" style="text-align:center;margin-top:0">Turn the page ›</p></div>`});
+  add({ch:-1,foot:null,html:()=>`<div class="tp"><p class="kick">A private retrospective</p><h1>Sagar<em>Pictures</em></h1><div class="seal-s">S</div><p class="lead" style="text-align:center;margin:0">1950 — 2026</p><div class="rule" style="width:40%"></div><p class="kick sm" style="text-align:center;margin-top:0">Turn the page ›</p></div>`});
   add({ch:-1,foot:'Contents',html:()=>`<p class="kick">Contents</p><h2 class="h">What the <i>book</i> holds</h2><ul class="toc">${[['I','Legacy','five chapters'],['II','The First Film','classic beginnings'],['III','The Library',FILMS.length+' titles'],['IV','Coming Attractions','on the slate'],['V','Curtain Call','credits']].map((c,i)=>`<li><button data-ch="${i}"><span>${c[0]}</span><i>${c[1]}</i><em>${c[2]}</em></button></li>`).join('')}</ul><p class="note">Click a ribbon tab, a page corner, or use ← → to turn the pages.</p>`});
-  add({ch:0,foot:'Legacy',html:()=>`<p class="kick">Chapter I · The Legacy</p><h2 class="h">From big screen <i>to television</i></h2><p class="lead dc">From motion picture roots to iconic television sagas and digital expansion — the Chi Sagar Pictures story.</p><p class="b">Turn the page to read each era. Tap any stamp to open that title’s file.</p><div class="stats"><div><b>1950</b><span>Legacy root</span></div><div><b>${FILMS.length}</b><span>Titles in book</span></div><div><b>1965</b><span>Arzoo release</span></div><div><b>1987</b><span>Ramayan era</span></div></div>`});
+  add({ch:0,foot:'Legacy',html:()=>`<p class="kick">Chapter I · The Legacy</p><h2 class="h">From big screen <i>to television</i></h2><p class="lead dc">From motion picture roots to iconic television sagas and digital expansion — the Sagar Pictures story.</p><p class="b">Turn the page to read each era. Tap any stamp to open that title’s file.</p><div class="stats"><div><b>1950</b><span>Legacy root</span></div><div><b>${FILMS.length}</b><span>Titles in book</span></div><div><b>1965</b><span>Arzoo release</span></div><div><b>1987</b><span>Ramayan era</span></div></div>`});
   for(let i=0;i<ERAS.length;i+=2)add({ch:0,foot:'Legacy',html:()=>ERAS.slice(i,i+2).map(eraBlock).join('')});
   add({ch:0,foot:'Legacy',html:()=>`<p class="kick">At a glance</p><h2 class="h">The eras <i>in brief</i></h2><table class="idx">${ERAS.map(e=>`<tr><td>${e.rng.replace(/ – /,'–')}</td><td>${e.h}</td></tr>`).join('')}</table>`});
   add({ch:1,foot:'The First Film',html:()=>{const F=FIRST[st.first],f=st.first==='banner'?FK('Arzoo',1965):FK('Ramayan',1987);return `<div class="fl"><p class="kick">Chapter II · The First Film</p><div class="seg"><button data-first="banner" class="${st.first==='banner'?'on':''}">Classic feature</button><button data-first="karan" class="${st.first==='karan'?'on':''}">TV milestone</button></div><h2>${esc(F.title)}</h2><p class="kick sm" style="margin-top:0">${F.year} · ${f.genres.join(' · ')} · ${esc(F.dir)}</p><p class="lead">${F.story}</p><dl class="cr">${F.cast2.map(c=>`<dt>${c[0]}</dt><dd>${esc(c[1])}</dd>`).join('')}</dl><button class="btn o" data-film="${esc(F.title)}|${F.year}">Open full file</button></div>`}});
@@ -375,8 +375,8 @@ function buildPages(){
   if((P.length%2)===1)add({ch:2,foot:'Notes',html:()=>`<p class="kick">Notes</p><div style="height:78%;background:repeating-linear-gradient(transparent 0 2.1em,var(--rule) 2.1em calc(2.1em + 1px))"></div>`});
   add({ch:3,foot:'Coming Attractions',html:()=>`<p class="kick">Chapter IV · Coming Attractions</p><h2 class="h">Admit <i>one</i></h2>${UP.map(u=>`<button class="ticket ${st.torn.has(u.id)?'torn':''}" data-up="${u.id}"><div class="tm"><div class="when">${u.lab}</div><h3>${u.title}</h3><div class="meta">${u.meta}</div><div class="cd" data-t="${u.date}"></div></div><div class="ts">ADMIT<br>ONE<br>★</div></button>`).join('')}`});
   add({ch:3,foot:'Coming Attractions',html:()=>`<p class="kick">Recent &amp; milestone titles</p><button class="mini" data-film="Kakabhushundi Ramayan|2024"><b>Kakabhushundi Ramayan</b><small>2024 · Mythological saga series</small></button><button class="mini" data-film="1971|2007"><b>1971</b><small>2007 · Manoj Bajpayee, Ravi Kishan</small></button><p class="kick sm">On the horizon · announced or reported</p>${HORIZON.map(h=>`<div class="note"><b>${h[0]}</b><br>${h[1]}</div>`).join('')}<p class="b" style="font-size:.85em;color:var(--ink2);margin-top:1.2em">Slate dates as announced publicly; subject to change.</p>`});
-  add({ch:4,foot:'Credits',html:()=>`<div class="tp"><p class="kick">Chapter V · Curtain Call</p><h2 class="h" style="text-align:center">Storytelling <i>across eras.</i></h2><p class="lead" style="text-align:center">Rooted in the vision of Ramanand Sagar.<br>Carried forward by the Sagar legacy.</p><p class="b" style="text-align:center;max-width:22em">Chi Sagar Pictures · Cinema · Television · Digital</p><div style="margin-top:.8em;text-align:center"><button class="btn" data-replay="1">Replay the invitation</button><button class="btn o" data-ch="2">Back to the library</button></div></div>`});
-  add({ch:4,foot:'Credits',html:()=>`<p class="kick">Correspondence</p><h2 class="h">Prepared <i>for</i> the client</h2><dl class="cr"><dt>Concept</dt><dd>The Sealed Invitation — interactive presentation</dd><dt>Prepared by</dt><dd>Isometix Solutions LLP</dd><dt>Contact</dt><dd>hello@isometix.com</dd><dt>Client</dt><dd>Chi Sagar Pictures (concept presentation)</dd></dl><div class="rule"></div><p class="disc">Unofficial concept presentation prepared as a design proposal for Chi Sagar Pictures. Titles, casts and dates are compiled from public records and should be verified before publishing. Poster artwork is original generative art.</p>`});
+  add({ch:4,foot:'Credits',html:()=>`<div class="tp"><p class="kick">Chapter V · Curtain Call</p><h2 class="h" style="text-align:center">Storytelling <i>across eras.</i></h2><p class="lead" style="text-align:center">Rooted in the vision of Ramanand Sagar.<br>Carried forward by the Sagar legacy.</p><p class="b" style="text-align:center;max-width:22em">Sagar Pictures · Cinema · Television · Digital</p><div style="margin-top:.8em;text-align:center"><button class="btn" data-replay="1">Replay the invitation</button><button class="btn o" data-ch="2">Back to the library</button></div></div>`});
+  add({ch:4,foot:'Credits',html:()=>`<p class="kick">Correspondence</p><h2 class="h">Prepared <i>for</i> the client</h2><dl class="cr"><dt>Concept</dt><dd>The Sealed Invitation — interactive presentation</dd><dt>Prepared by</dt><dd>Isometix Solutions LLP</dd><dt>Contact</dt><dd>hello@isometix.com</dd><dt>Client</dt><dd>Sagar Pictures (concept presentation)</dd></dl><div class="rule"></div><p class="disc">Unofficial concept presentation prepared as a design proposal for Sagar Pictures. Titles, casts and dates are compiled from public records and should be verified before publishing. Poster artwork is original generative art.</p>`});
   if((P.length%2)===1)add({ch:4,foot:null,html:()=>`<div class="tp"><div class="orn">✦</div></div>`});
   pages=P;CH=ch.map((idx,i)=>({idx,name:CHN[i]}));
 }
